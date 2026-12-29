@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Image prompt composer with light swatches | promptgallery</title>
+<meta name="description" content="Compose an image prompt from subject, setting, light, medium, mood and framing. See an abstract swatch of the light and colours, then copy.">
+<link rel="canonical" href="https://promptgallery.github.io/">
+<meta property="og:title" content="Image prompt composer">
+<meta property="og:description" content="Choose the light, medium, mood and framing. See a swatch, copy the prompt, hang the good ones on your wall.">
+<meta property="og:url" content="https://promptgallery.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232c5a52'/%3E%3Cpath d='M6 7h20v18H6z' fill='%23f0ddb9' stroke='%23c9a45c' stroke-width='3'/%3E%3Ccircle cx='19' cy='14' r='3.5' fill='%23a63d22'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Image prompt composer</h1><p>Choose what is in the picture and how it is lit. Copy the prompt into any image tool.</p></header>
+<main>
+<div class="wall">
+  <figure><div id="frame"></div><figcaption id="cap"></figcaption></figure>
+  <div class="placard"><h2>Prompt</h2><p id="prompt" role="status"></p>
+  <div class="acts"><button id="copy" class="main" type="button">Copy prompt</button><button id="save" type="button">Save to wall</button><button id="svg" type="button">Download swatch</button></div><p id="msg" role="status"></p></div>
+</div>
+<form id="form" autocomplete="off">
+  <div class="wide"><label for="subject">Subject</label><input id="subject" maxlength="400"></div>
+  <div class="wide"><label for="setting">Setting</label><input id="setting" maxlength="400"></div>
+  <div><label for="light">Light</label><select id="light"></select></div>
+  <div><label for="palette">Palette</label><select id="palette"></select></div>
+  <div><label for="medium">Lens or medium</label><select id="medium"></select></div>
+  <div><label for="mood">Mood</label><select id="mood"></select></div>
+  <div><label for="composition">Composition</label><select id="composition"></select></div>
+  <div><label for="shape">Shape</label><select id="shape"></select></div>
+  <div class="wide"><label for="avoid">Avoid (optional)</label><input id="avoid" maxlength="400" placeholder="text, extra people"></div>
+  <div class="wide"><button id="shuffle" type="button">Shuffle an idea</button></div>
+  <p class="wide">The swatch is an abstract sketch of the light, colours and framing, drawn by this page. It does not show what an image tool will make. To get a certain style, describe its shapes, marks and materials.</p>
+</form>
+<section aria-labelledby="sh"><h2 id="sh">Your wall</h2><p id="empty">Nothing saved yet. Save a prompt and it hangs here, in this browser only.</p><ul id="saved"></ul></section>
+</main>
+<footer><p>Free to use, no account. Your prompts never leave this browser. <a href="https://github.com/promptgallery/promptgallery.github.io">Source on GitHub</a></p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
