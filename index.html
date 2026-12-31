@@ -11,8 +11,16 @@
 <meta property="og:url" content="https://promptgallery.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232c5a52'/%3E%3Cpath d='M6 7h20v18H6z' fill='%23f0ddb9' stroke='%23c9a45c' stroke-width='3'/%3E%3Ccircle cx='19' cy='14' r='3.5' fill='%23a63d22'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
 </head>
 <body>
+<!-- guide:bar -->
+<div class="gd-bar" role="navigation" aria-label="About this site">
+<p><strong>promptgallery</strong> <span>Describe a picture clearly enough for an image tool to draw it.</span></p>
+<div><button type="button" data-goto="gd-what">What it is</button><button type="button" data-goto="gd-how">How it works</button><button type="button" data-goto="gd-examples">Examples</button><button type="button" data-goto="gd-questions">Questions</button><a href="https://github.com/promptgallery/promptgallery.github.io">GitHub</a></div>
+</div>
+<!-- /guide:bar -->
 <header><h1>Image prompt composer</h1><p>Choose what is in the picture and how it is lit. Copy the prompt into any image tool.</p></header>
 <main>
 <div class="wall">
@@ -35,6 +43,33 @@
 </form>
 <section aria-labelledby="sh"><h2 id="sh">Your wall</h2><p id="empty">Nothing saved yet. Save a prompt and it hangs here, in this browser only.</p><ul id="saved"></ul></section>
 </main>
+<!-- guide -->
+<div class="gd" role="region" aria-label="Guide">
+<div class="gd-sec" id="gd-what" tabindex="-1"><h2>What is an image prompt?</h2><div>
+<p class="gd-lead">Image tools draw what you describe, so a thin description gives an average picture. “A boat” leaves the light, the distance, the colors and the mood to chance. A photographer or painter would decide all of those first, and a good prompt does the same in words.</p>
+<p>This page asks for those decisions one at a time: subject, setting, light, lens or medium, mood, composition, palette and shape. It joins them into a prompt you can paste into any image tool. The framed swatch is a small abstract sketch of your light and colors. It is drawn by the page, not by AI.</p>
+<h3>Who it’s for</h3>
+<ul><li>Beginners who get flat results</li><li>Writers and teachers who need illustrations</li><li>Anyone making a set of images in one style</li></ul></div></div>
+<div class="gd-sec" id="gd-how" tabindex="-1"><h2>How it works</h2>
+<ol><li><h3>Name the subject</h3><p>Be specific. “An old rowing boat” beats “a boat”.</p></li>
+<li><h3>Choose the light first</h3><p>It changes the picture more than anything else on the list.</p></li>
+<li><h3>Set the rest</h3><p>Pick a lens or medium, a mood, a composition, a palette and a shape.</p></li>
+<li><h3>Copy or save</h3><p>Paste the prompt into your image tool, or save it to your wall to use again.</p></li></ol></div>
+<div class="gd-sec" id="gd-examples" tabindex="-1"><h2>Examples</h2><div class="gd-exs">
+<div class="gd-ex"><h3>From four words to a full prompt</h3><p class="gd-l">You enter</p><pre tabindex="0">Subject: an old rowing boat
+Setting: a flooded meadow at the edge of a village
+Light: low golden sun
+Avoid: text, extra people</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">An old rowing boat, set in a flooded meadow at the edge of a village. Photograph, 35mm lens, natural perspective. Low golden hour sunlight, long soft shadows, calm, quiet mood, subject placed off centre on a third. Palette of rust, amber and ink blue, 3:2 landscape format. Avoid: text, extra people.</pre></div>
+<div class="gd-ex"><h3>One change, a new picture</h3><p class="gd-l">You enter</p><pre tabindex="0">Low golden sun changed to Blue hour</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">“cool blue hour light just after sunset” replaces the golden light. Everything else stays the same.</pre><p>Change one thing at a time to learn what each choice does.</p></div></div></div>
+<div class="gd-sec" id="gd-questions" tabindex="-1"><h2>Questions</h2><div>
+<h3>Does it create the image?</h3>
+<p>No. It writes the prompt. Paste it into the image tool you already use.</p>
+<h3>My tool ignores the format or lens.</h3>
+<p>Tools read prompts differently. Many have their own setting for the shape of the picture, so use that instead.</p>
+<h3>Can I ask for an artist’s style?</h3>
+<p>The page doesn’t offer artists’ names. Describe what you like about the style, such as thick brush marks or bold carved shapes, and you’ll have more control.</p></div></div>
+</div>
+<!-- /guide -->
 <footer><p>Free to use, no account. Your prompts never leave this browser. <a href="https://github.com/promptgallery/promptgallery.github.io">Source on GitHub</a></p></footer>
 <script type="module" src="app.js"></script>
 </body>
